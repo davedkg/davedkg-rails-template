@@ -60,7 +60,7 @@ group :test do
 end
 
 group :production do
-  gem "newrelic_rpm", "~> 10.9.1"
+  gem "newrelic_rpm", "~> 10.10.0"
   gem "stackprof", "~> 0.2.26"
   gem "sentry-ruby", "~> 7.3.0"
   gem "sentry-rails", "~> 7.3.0"
